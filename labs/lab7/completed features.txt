@@ -11,7 +11,7 @@ Walkthrough with screenshots (up to 15 pages)         Required       4          
 
 Foundational Functionality (15 total points)
 ----------------------------------------------------------------------------------------------------------------
-Use your own products rather than the sample products from Labs 7 and 8.
+used the lab base from the posted lab solutions. 
 
 Product listing, search, and product details           Lab 7          3                DONE
 Shopping cart, checkout, and ordering                  Lab 7          4                DONE
@@ -30,8 +30,8 @@ Cart quantity updates and removing items               Cart           3         
 Cart stored in database between sessions               Cart           3                DONE-v
 User registration and account editing                  Customer       4                TODO
 Email verification and password reset                  Customer       4                TODO
-Authenticated checkout with payment and shipping info  Cart           3                DONE-v(card info is not stored)
-View and update warehouse inventory                    Admin          5                TODO
+Authenticated checkout with payment and shipping info  Cart           3                DONE-v(card info is not stored, as we have no payment proccecing.)
+View and update warehouse inventory                    Admin          5                DONE-v
 Administrator product management (add/edit/delete)     Admin          5                TODO
 Advanced reporting with charts                         Admin          4                TODO
 AJAX or substantial client-side interactivity          UI             4                NOPE
