@@ -65,10 +65,13 @@ private boolean updateAccountInfo(String username, Map<String, String> accountIn
 <html>
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Account Information</title>
+    <link rel="stylesheet" href="css/account-orders.css">
 </head>
 <body>
-<h2>Account Information</h2>
+<main class="page-shell account-page">
+<h1>Account Information</h1>
 <%
 request.setCharacterEncoding("UTF-8");
 String username = (String) session.getAttribute("authenticatedUser");
@@ -120,12 +123,12 @@ else if ("POST".equalsIgnoreCase(request.getMethod())) {
 }
 %>
 <% if (message != null) { %>
-    <p role="status"><%= escapeHtml(message) %></p>
+    <p class="status-message" role="status"><%= escapeHtml(message) %></p>
 <% } %>
 
 <% if (accountInfo != null) { %>
-<form method="post" action="account.jsp" id="account-form" data-editing="<%= editMode %>">
-    <div>
+<form method="post" action="account.jsp" id="account-form" class="account-form" data-editing="<%= editMode %>">
+    <div class="account-identity">
         <strong>Username:</strong>
         <span><%= escapeHtml(accountInfo.get("username")) %></span>
     </div>
@@ -146,7 +149,7 @@ else if ("POST".equalsIgnoreCase(request.getMethod())) {
         String inputType = "email".equals(fieldId) ? "email"
             : "phonenum".equals(fieldId) ? "tel" : "text";
     %>
-    <div>
+    <div class="account-field">
         <label for="<%= fieldId %>"><%= field[1] %>:</label>
         <span class="account-value" id="<%= fieldId %>-display"><%= escapeHtml(accountInfo.get(fieldId)) %></span>
         <% if ("country".equals(fieldId)) { %>
@@ -167,7 +170,8 @@ else if ("POST".equalsIgnoreCase(request.getMethod())) {
     </div>
 </form>
 <% } %>
-<p><a href="index.jsp">Main Page</a></p>
+<p class="page-footer"><a href="index.jsp">Main Page</a></p>
+</main>
 
 <script>
 (() => {

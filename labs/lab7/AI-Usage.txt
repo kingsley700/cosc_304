@@ -8,3 +8,9 @@ File: account.jsp
 Agent: Copilot Fusion
 Model: gpt-6-luna
 Prompt: Please complete the account page. Included are two functions. One retreives the current user's account, while the other updates it. In `account.jsp` only, please add the required HTML/JS for the account info page. Current information should be displayed statically, required the user to click an `edit` button before any updates can be made. The country field should be a select between `Canada` and `United States`.
+
+Used AI to generate css styling for Account and Orders pages
+Files: account.jsp, orders.jsp, css/account-orders.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Please clean up the styling of orders.jsp and account.jsp. It doesn't have to be fancy, just neatly styled
