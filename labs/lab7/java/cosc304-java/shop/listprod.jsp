@@ -13,6 +13,7 @@
 </head>
 <body>
 <div class="page-shell product-page">
+<a href="index.jsp">Back to Main Page</a>
 <h1>Search Products</h1>
 <p class="page-intro">Search names and descriptions, then combine category, price, and availability filters.</p>
 <form method="get" action="listprod.jsp">

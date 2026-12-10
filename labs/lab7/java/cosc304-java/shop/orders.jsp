@@ -12,6 +12,7 @@
 </head>
 <body>
 <main class="page-shell orders-page">
+<a href="index.jsp">Back to Main Page</a>
 <h1>My Orders</h1>
 <%
 String username = (String) session.getAttribute("authenticatedUser");
