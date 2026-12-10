@@ -77,3 +77,9 @@ Files product.jsp, listprod.jsp
 Agent: Copilot Fusion
 Model: gpt-6-luna
 Prompt: After composing down and up, I recieve a 500 error when trying to retrieve the product list. The root cause is listed as `price is null`
+
+Beautified the header.jsp file, changing to a jspf file and appling consistent CSS Styling to the header and all pages without existing formatting
+Files: css/register.css, css/site.css, acccount.jsp, admin.jsp, checkout.jsp, header.jspf, listorder.jsp, listprod.jsp, loaddata.jsp, login.jsp, order.jsp, product.jsp, ship.jsp, showcart.jsp, warehouse.jsp
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Change the existing header.jsp file and change it into a jspf file containing a nav bar. The header should be included in every page. Finally, apply consistent styling to all pages that currently don't have any

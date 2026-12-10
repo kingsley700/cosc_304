@@ -9,9 +9,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BCML - Product Search</title>
+<link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/product-list.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 <div class="page-shell product-page">
 <a href="index.jsp">Back to Main Page</a>
 <h1>Search Products</h1>

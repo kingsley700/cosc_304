@@ -1,0 +1,16 @@
+<header class="site-header">
+    <a class="site-brand" href="index.jsp">Big Corporate Money Laundering</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.jsp">Home</a>
+        <a href="listprod.jsp">Shop</a>
+        <a href="showcart.jsp">Cart</a>
+        <% if (session.getAttribute("authenticatedUser") != null) { %>
+        <a href="account.jsp">Account</a>
+        <a href="orders.jsp">My Orders</a>
+        <a href="logout.jsp">Log Out</a>
+        <% } else { %>
+        <a href="login.jsp">Log In</a>
+        <a href="register.jsp">Register</a>
+        <% } %>
+    </nav>
+</header>

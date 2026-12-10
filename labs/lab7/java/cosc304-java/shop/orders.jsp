@@ -8,9 +8,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Orders</title>
+<link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/account-orders.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 <main class="page-shell orders-page">
 <a href="index.jsp">Back to Main Page</a>
 <h1>My Orders</h1>

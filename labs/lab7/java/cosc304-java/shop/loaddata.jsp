@@ -4,9 +4,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>COSC 304 Database Setup</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>COSC 304 Database Setup</title>
+    <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 
 <h2>COSC 304 Store Database</h2>
 

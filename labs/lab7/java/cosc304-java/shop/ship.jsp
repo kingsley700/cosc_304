@@ -4,9 +4,14 @@
 <%@ include file="escape.jspf" %>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>Shipment Processing</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shipment Processing</title>
+    <link rel="stylesheet" href="css/site.css">
+</head>
 <body>
-<%@ include file="header.jsp" %>
+<%@ include file="header.jspf" %>
 <h2>Process Shipment</h2>
 <%
 String orderIdText = request.getParameter("orderId");
