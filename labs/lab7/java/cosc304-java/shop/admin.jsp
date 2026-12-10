@@ -5,8 +5,14 @@
 <%@ include file="escape.jspf" %>
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>Administrator Sales Report</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Administrator Sales Report</title>
+    <link rel="stylesheet" href="css/site.css">
+</head>
 <body>
+<%@ include file="header.jspf" %>
 <h1>Administrator Sales Report by Day</h1>
 <p>Signed in as <strong><%= escapeHtml(session.getAttribute("authenticatedUser")) %></strong></p>
 <%

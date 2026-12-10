@@ -9,12 +9,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Product Details</title>
+    <link rel="stylesheet" href="css/site.css">
     <link rel="stylesheet" href="css/product-list.css">
     <link rel="stylesheet" href="css/product-details.css">
     <link rel="stylesheet" href="css/review.css">
 </head>
 <body>
-<%@ include file="header.jsp" %>
+<%@ include file="header.jspf" %>
 <a href="listprod.jsp">Back to Shopping</a>
 <main class="page-shell product-page">
 <h1>Product Details</h1>

@@ -6,9 +6,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>BCML - Orders</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BCML - Orders</title>
+    <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 <a href="index.jsp">Back to Main Page</a>
 <h1>Order List</h1>
 

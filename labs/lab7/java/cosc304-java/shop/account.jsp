@@ -67,9 +67,11 @@ private boolean updateAccountInfo(String username, Map<String, String> accountIn
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Account Information</title>
+    <link rel="stylesheet" href="css/site.css">
     <link rel="stylesheet" href="css/account-orders.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 <main class="page-shell account-page">
 <h1>Account Information</h1>
 <%

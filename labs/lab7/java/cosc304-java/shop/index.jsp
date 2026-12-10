@@ -7,9 +7,12 @@ String userName = (String) session.getAttribute("authenticatedUser");
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>BCML Grocery Main Page</title>
+    <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<%@ include file="header.jspf" %>
 <h1 align="center">Welcome to Big Cooperate Money Laundering</h1>
 
 <h2 align="center"><a href="listprod.jsp">Begin Shopping</a></h2>

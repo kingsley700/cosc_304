@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1.5rem;
+    background: #f3f5f8;
+    color: #263445;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: #1769aa;
+}
+
+a:hover {
+    color: #104c7d;
+}
+
+.site-header {
+    display: flex;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin: 0 auto 2rem;
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    background: #1b2b3b;
+    box-shadow: 0 3px 12px rgb(26 45 68 / 12%);
+}
+
+.site-brand,
+.site-nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.site-nav a {
+    border-radius: 6px;
+    padding: 0.45rem 0.65rem;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: #30475f;
+    color: #fff;
+}
+
+h1,
+h2,
+h3 {
+    color: #1b2b3b;
+}
+
+input,
+select,
+textarea,
+button {
+    max-width: 100%;
+    font: inherit;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    border: 1px solid #bdc9d6;
+    border-radius: 6px;
+    padding: 0.55rem 0.7rem;
+    color: #263445;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    border: 0;
+    border-radius: 6px;
+    padding: 0.6rem 0.9rem;
+    background: #1769aa;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: #104c7d;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dce3eb;
+    padding: 0.65rem 0.8rem;
+    text-align: left;
+}
+
+th {
+    background: #eaf0f6;
+    color: #1b2b3b;
+}
+
+form,
+table {
+    max-width: 100%;
+}
+
+:focus-visible {
+    outline: 3px solid #8cc8f2;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0.75rem;
+    }
+
+    .site-header {
+        margin-bottom: 1.25rem;
+        padding: 1rem;
+    }
+}

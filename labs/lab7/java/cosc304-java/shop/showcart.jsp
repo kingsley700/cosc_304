@@ -18,7 +18,10 @@ private String escapeHtml(Object value)
 <!DOCTYPE html>
 <html>
 <head>
-<title>Your Shopping Cart</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Shopping Cart</title>
+    <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
@@ -30,7 +33,10 @@ if (customerId == null)
     response.sendRedirect("login.jsp");
     return;
 }
+%>
+<%@ include file="header.jspf" %>
 
+<%
 NumberFormat currFormat = NumberFormat.getCurrencyInstance();
 
 double total = 0;

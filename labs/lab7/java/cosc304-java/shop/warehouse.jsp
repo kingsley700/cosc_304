@@ -8,7 +8,10 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Warehouse Management</title>
+<link rel="stylesheet" href="css/site.css">
 
 <style>
 body {
@@ -49,6 +52,7 @@ th, td {
 </head>
 
 <body>
+<%@ include file="header.jspf" %>
 <div class="container">
 
 <a href="index.jsp">Back to Main Page</a>
