@@ -31,7 +31,7 @@ Cart stored in database between sessions               Cart           3         
 User registration and account editing                  Customer       4                DONE-a
 Email verification and password reset                  Customer       4                TODO
 Authenticated checkout with payment and shipping info  Cart           3                DONE-v(card info is not stored)
-View and update warehouse inventory                    Admin          5                TODO
+View and update warehouse inventory                    Admin          5                TODO-4
 Administrator product management (add/edit/delete)     Admin          5                TODO
 Advanced reporting with charts                         Admin          4                TODO
 AJAX or substantial client-side interactivity          UI             4                NOPE

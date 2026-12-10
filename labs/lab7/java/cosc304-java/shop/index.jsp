@@ -24,6 +24,7 @@ String userName = (String) session.getAttribute("authenticatedUser");
 
 <h2 align="center"><a href="customer.jsp">Customer Information</a></h2>
 <h2 align="center"><a href="admin.jsp">Administrator Report</a></h2>
+<h2 align="center"><a href="warehouse.jsp">Warehouse Management</a></h2>
 
 <h3 align="center">Shipment Tests</h3>
 <p align="center"><a href="ship.jsp?orderId=1">Process order 1</a> |
