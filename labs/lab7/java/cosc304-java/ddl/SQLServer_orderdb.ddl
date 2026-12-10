@@ -137,11 +137,12 @@ CREATE TABLE productinventory (
 
 CREATE TABLE review (
     reviewId            INT IDENTITY,
-    reviewRating        INT,
-    reviewDate          DATETIME,   
-    customerId          INT,
-    productId           INT,
-    reviewComment       VARCHAR(1000),          
+    reviewRating        INT NOT NULL,
+    reviewDate          DATETIME NOT NULL DEFAULT GETDATE(),   
+    customerId          INT NOT NULL,
+    productId           INT NOT NULL,
+    reviewComment       VARCHAR(1000),
+    verified            BIT NOT NULL DEFAULT 0,
     PRIMARY KEY (reviewId),
     FOREIGN KEY (customerId) REFERENCES customer(customerId)
         ON UPDATE CASCADE ON DELETE CASCADE,
