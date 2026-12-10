@@ -6,13 +6,16 @@ added looping that wouldnt crash(sad)(updateshoppingcart.jsp) - https://chatgpt.
 filled setints in addcart - https://chatgpt.com/share/6b186a42-7dd8-83e8-a5c7-26a97d088be7
 reformatted addcart.jsp (minimal) - https://chatgpt.com/share/6b188369-9f20-83e8-855b-9f01a656eb6c
 rearranged showcart.jsp  -https://chatgpt.com/share/6b1888cd-afe8-83e8-b9e8-423a7e1e6971
-note it also generated some sql sample code, witch i double checked.
+note: it also generated some sql sample code, witch i double checked.
 otherwise, it mostly shuffled existing html. 
-updated orders to take from database - https://chatgpt.com/share/6b1893ed-28a0-83e8-8b11-ef3cba9834fe
+updated orders.jsp to take from database - https://chatgpt.com/share/6b1893ed-28a0-83e8-8b11-ef3cba9834fe
 note, this was a large piece of code done by ai. i checked the areas it generated
 all other code outside markers was only minimally changed (ai start/end)
 ai made html on checkout page - https://chatgpt.com/share/6b189ec2-3670-83e8-9be9-2bc12c9e5f38
 ai completed the rest of html formatting and error messages (small) - https://chatgpt.com/share/6b189ef5-96e4-83e8-8531-ddf9cf776276
+ai made all html for warehouse.jsp - https://chatgpt.com/share/6b1a0b50-bad0-83e8-9e1a-79b83b11e7ae
+ai made all sql for warehouse.jsp. - https://chatgpt.com/share/6b1a0f11-2854-83e8-992d-85885d5cdbf4
+note: this is my only file made completly from ai. note at top of file. 
 
 Adam
 
