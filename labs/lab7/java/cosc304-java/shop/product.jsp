@@ -41,8 +41,11 @@ catch (NumberFormatException ex)
 
 if (productId > 0)
 {
-    String sql = "SELECT productId, productName, productPrice, productDesc, "
-               + "productImageURL, productImage FROM product WHERE productId = ?";
+    String sql = "SELECT p.productId, p.productName, "
+               + "COALESCE((SELECT MIN(pi.price) FROM productinventory pi "
+               + "WHERE pi.productId = p.productId), p.productPrice) AS productPrice, "
+               + "p.productDesc, p.productImageURL, p.productImage "
+               + "FROM product p WHERE p.productId = ?";
     NumberFormat money = NumberFormat.getCurrencyInstance(Locale.CANADA);
     try (Connection con = getConnection();
          PreparedStatement ps = con.prepareStatement(sql))
@@ -80,7 +83,7 @@ if (productId > 0)
 <% } %>
 <% if (productFound) {
     NumberFormat money = NumberFormat.getCurrencyInstance(Locale.CANADA);
-    String addLink = "addcart.jsp?id=" + productId
+    String addLink = price == null ? null : "addcart.jsp?id=" + productId
         + "&name=" + URLEncoder.encode(productName, StandardCharsets.UTF_8)
         + "&price=" + price.toPlainString();
     boolean hasImageURL = imageURL != null && !imageURL.isBlank();
@@ -95,13 +98,17 @@ if (productId > 0)
                 </div>
                 <div>
                     <dt>Price</dt>
-                    <dd class="product-price"><%= money.format(price) %></dd>
+                    <dd class="product-price"><%= price == null ? "Unavailable" : money.format(price) %></dd>
                 </div>
             </dl>
             <% if (description != null && !description.isEmpty()) { %>
                 <p class="product-description"><%= escapeHtml(description) %></p>
             <% } %>
-            <a class="add-to-cart" href="<%= escapeHtml(addLink) %>">Add to Cart</a>
+            <% if (price != null) { %>
+                <a class="add-to-cart" href="<%= escapeHtml(addLink) %>">Add to Cart</a>
+            <% } else { %>
+                <p>Price unavailable; this product cannot be added to the cart.</p>
+            <% } %>
         </div>
         <div class="product-images">
             <% if (hasImageURL) { %>

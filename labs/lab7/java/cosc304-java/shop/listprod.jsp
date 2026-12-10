@@ -66,11 +66,14 @@ if (selectedCategoryParams != null)
     }
 }
 
+String inventoryPriceExpression =
+    "COALESCE((SELECT MIN(pi.price) FROM productinventory pi " +
+    "WHERE pi.productId = p.productId), p.productPrice)";
 String[][] sortableColumns = {
     {"id", "Product ID", "p.productId"},
     {"name", "Product", "p.productName"},
     {"category", "Category", "c.categoryName"},
-    {"price", "Price", "p.productPrice"},
+    {"price", "Price", "productPrice"},
     {"unitsSold", "Units Sold", "unitsSold"},
     {"stock", "Stock Quantity", "stockQuantity"}
 };
@@ -173,15 +176,15 @@ try (Connection con = getConnection())
     if (filterError == null)
     {
         StringBuilder sql = new StringBuilder(
-            "SELECT p.productId, p.productName, p.productPrice, c.categoryName, " +
+            "SELECT p.productId, p.productName, " + inventoryPriceExpression + " AS productPrice, c.categoryName, " +
             "COALESCE((SELECT SUM(pi.quantity) FROM productinventory pi " +
             "WHERE pi.productId = p.productId), 0) AS stockQuantity, " +
             "COALESCE((SELECT SUM(op.quantity) FROM orderproduct op " +
             "WHERE op.productId = p.productId), 0) AS unitsSold " +
             "FROM product p LEFT JOIN category c ON p.categoryId = c.categoryId " +
             "WHERE (p.productName LIKE ? OR p.productDesc LIKE ?)");
-        if (minPrice != null) sql.append(" AND p.productPrice >= ?");
-        if (maxPrice != null) sql.append(" AND p.productPrice <= ?");
+        if (minPrice != null) sql.append(" AND " + inventoryPriceExpression + " >= ?");
+        if (maxPrice != null) sql.append(" AND " + inventoryPriceExpression + " <= ?");
         if (!selectedCategories.isEmpty())
         {
             sql.append(" AND p.categoryId IN (");
@@ -233,17 +236,23 @@ try (Connection con = getConnection())
                     String categoryName = products.getString("categoryName");
                     int stockQuantity = products.getInt("stockQuantity");
                     int unitsSold = products.getInt("unitsSold");
-                    String addCartUrl = "addcart.jsp?id=" + id
-                        + "&amp;name=" + URLEncoder.encode(productName, StandardCharsets.UTF_8)
-                        + "&amp;price=" + price.toPlainString();
+                    String priceDisplay = price == null ? "Unavailable" : currency.format(price);
+                    String addCartAction = "Unavailable";
+                    if (price != null)
+                    {
+                        String addCartUrl = "addcart.jsp?id=" + id
+                            + "&amp;name=" + URLEncoder.encode(productName, StandardCharsets.UTF_8)
+                            + "&amp;price=" + price.toPlainString();
+                        addCartAction = "<a href=\"" + addCartUrl + "\">Add to Cart</a>";
+                    }
 
                     out.println("<tr><td>" + id + "</td>"
                         + "<td><a href=\"product.jsp?id=" + id + "\">" + escapeHtml(productName) + "</a></td>"
                         + "<td>" + escapeHtml(categoryName == null ? "Uncategorized" : categoryName) + "</td>"
-                        + "<td>" + currency.format(price) + "</td>"
+                        + "<td>" + escapeHtml(priceDisplay) + "</td>"
                         + "<td>" + unitsSold + "</td>"
                         + "<td>" + stockQuantity + "</td>"
-                        + "<td><a href=\"" + addCartUrl + "\">Add to Cart</a></td></tr>");
+                        + "<td>" + addCartAction + "</td></tr>");
                 }
 
                 if (resultCount == 0)
