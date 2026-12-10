@@ -62,6 +62,12 @@ Prompt: Improve the styling of the product details page to be similar to existin
 
 Display product reviews on product details page
 Files: product.jsp, productReview.jspf, css/product-details.css
-Agent: Copilor Fusion
+Agent: Copilot Fusion
 Model: gpt-6-luna
 Prompt: List submitted reviews under the product's details. Limit to 5, but add funcitonality to continue viewing the next 5 orders. Order by review date (most recent first). Add indicatior if the review is verified.
+
+Fixed server error when loading products after new products were added to DDL
+Files product.jsp, listprod.jsp
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: After composing down and up, I recieve a 500 error when trying to retrieve the product list. The root cause is listed as `price is null`
