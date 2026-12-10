@@ -32,6 +32,9 @@ try (Connection con = getConnection();
     {
         java.sql.Date date = rs.getDate("salesDate");
         BigDecimal total = rs.getBigDecimal("dailyTotal");
+        if (total == null)
+            total = BigDecimal.ZERO;
+        out.println(total.getClass().getName());
         out.println("<tr><td>" + date + "</td><td>" + money.format(total) + "</td></tr>");
     }
     out.println("</table>");
