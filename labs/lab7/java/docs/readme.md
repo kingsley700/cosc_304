@@ -21,6 +21,9 @@
 
 # Walkthrough
 
+(some photos are outdated, however the walkthrough still works)
+
+
 Open [http://localhost/shop/](http://localhost/shop/).
 
 ![Main page](images/1.png)
