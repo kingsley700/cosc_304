@@ -9,6 +9,7 @@
 <title>BCML - Orders</title>
 </head>
 <body>
+<a href="index.jsp">Back to Main Page</a>
 <h1>Order List</h1>
 
 <%NumberFormat currFormat = NumberFormat.getCurrencyInstance();//money numbers

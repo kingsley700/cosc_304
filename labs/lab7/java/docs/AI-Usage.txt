@@ -1,0 +1,79 @@
+vassilios - chatgpt
+adam - Copilot
+
+Vasilios
+
+added completed features. used ai to align text.(all .txt files) - https://chatgpt.com/share/6b18559a-8fd0-83e8-85e0-a8d0db57bfbb
+used ai for most to all html throughout project - https://chatgpt.com/share/6b18559a-8fd0-83e8-85e0-a8d0db57bfbb
+added looping that wouldnt crash(sad)(updateshoppingcart.jsp) - https://chatgpt.com/share/6b186a42-7dd8-83e8-a5c7-26a97d088be7
+filled setints in addcart - https://chatgpt.com/share/6b186a42-7dd8-83e8-a5c7-26a97d088be7
+reformatted addcart.jsp (minimal) - https://chatgpt.com/share/6b188369-9f20-83e8-855b-9f01a656eb6c
+rearranged showcart.jsp  -https://chatgpt.com/share/6b1888cd-afe8-83e8-b9e8-423a7e1e6971
+note: it also generated some sql sample code, witch i double checked.
+otherwise, it mostly shuffled existing html. 
+updated orders.jsp to take from database - https://chatgpt.com/share/6b1893ed-28a0-83e8-8b11-ef3cba9834fe
+note, this was a large piece of code done by ai. i checked the areas it generated
+all other code outside markers was only minimally changed (ai start/end)
+ai made html on checkout page - https://chatgpt.com/share/6b189ec2-3670-83e8-9be9-2bc12c9e5f38
+ai completed the rest of html formatting and error messages (small) - https://chatgpt.com/share/6b189ef5-96e4-83e8-8531-ddf9cf776276
+ai made all html for warehouse.jsp - https://chatgpt.com/share/6b1a0b50-bad0-83e8-9e1a-79b83b11e7ae
+ai made all sql for warehouse.jsp. - https://chatgpt.com/share/6b1a0f11-2854-83e8-992d-85885d5cdbf4
+note: this is my only file made completly from ai. note at top of file. 
+
+Adam
+
+All AI generated code was reviewed by me.
+
+Used AI to generate the HTML and JavaScript portion of the Account Display/Update page
+File: account.jsp
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Please complete the account page. Included are two functions. One retreives the current user's account, while the other updates it. In `account.jsp` only, please add the required HTML/JS for the account info page. Current information should be displayed statically, required the user to click an `edit` button before any updates can be made. The country field should be a select between `Canada` and `United States`.
+
+Used AI to generate css styling for Account and Orders pages
+Files: account.jsp, orders.jsp, css/account-orders.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Please clean up the styling of orders.jsp and account.jsp. It doesn't have to be fancy, just neatly styled
+
+Completed advanced filtering feature with AI
+Files: listprod.jsp, css/product-list.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Refine the product list page to have advanced search, filtering, and sorting capabilities. Products should be able to be searched by name and description. Products should be able to be filtered by one or more category, by price, and by availability. Products should be able to be sorted on any column, defaulting to product id ascending. Please style it similarly to `account.jsp` and `orders.jsp`.
+
+Improved review page and product validation
+Files: review.jsp, createReview.jsp
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Change the review page to hide the form and prevent submission if the product id is not valid.
+
+Improved review page styling
+Files: review.jsp, css/review.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Improve the styling of the review page to be similar to existing styles. The review rating should allow the user to click on the number of stars they wish to review the product. The user should also be informed of the maximum number of characters they can use for thier review.
+
+Clean up review process
+Files: reviewForm.jspf, createReview.jsp, product.jsp, css/review.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Move the review form to be displayed underneath a product's details. 
+
+Improve styling for product details
+Files product.jsp, reviewForm.jspf, css/product-details.css, review.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: Improve the styling of the product details page to be similar to existing stylings.
+
+Display product reviews on product details page
+Files: product.jsp, productReview.jspf, css/product-details.css
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: List submitted reviews under the product's details. Limit to 5, but add funcitonality to continue viewing the next 5 orders. Order by review date (most recent first). Add indicatior if the review is verified.
+
+Fixed server error when loading products after new products were added to DDL
+Files product.jsp, listprod.jsp
+Agent: Copilot Fusion
+Model: gpt-6-luna
+Prompt: After composing down and up, I recieve a 500 error when trying to retrieve the product list. The root cause is listed as `price is null`

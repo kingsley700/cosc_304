@@ -1,18 +1,3 @@
-//checked through the file. this file was completly made by ai.
-//while functional, it has things not technically needed for this project.
-//we cant delete items, and we dont have different warehouses. 
-//this code still checks for duplicates. also, we dont have 
-//admin product management, so checking for if the item is still there
-//is not needed. however, i left those in incase we change our minds last 
-//minute to have those things. 
-
-// aside from that, the sql looks okay, even if it uses prepared statments
-// everywhere when it doesnt need to. 
-
-//overall, i give this ai code 7/10. functional, but bloated. 
-
-
-
 <%@ page import="java.sql.*" %>
 <%@ page import="java.math.BigDecimal" %>
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
@@ -74,6 +59,18 @@ th, td {
 <h2>Add Inventory</h2>
 
 <%
+//checked through the file. this file was completly made by ai.
+//while functional, it has things not technically needed for this project.
+//we cant delete items, and we dont have different warehouses. 
+//this code still checks for duplicates. also, we dont have 
+//admin product management, so checking for if the item is still there
+//is not needed. however, i left those in incase we change our minds last 
+//minute to have those things. 
+
+// aside from that, the sql looks okay, even if it uses prepared statments
+// everywhere when it doesnt need to. 
+
+//overall, i give this ai code 7/10. functional, but bloated. 
 
     String message = "";
 

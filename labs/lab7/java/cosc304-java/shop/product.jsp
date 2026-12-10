@@ -15,6 +15,7 @@
 </head>
 <body>
 <%@ include file="header.jsp" %>
+<a href="listprod.jsp">Back to Shopping</a>
 <main class="page-shell product-page">
 <h1>Product Details</h1>
 <%
